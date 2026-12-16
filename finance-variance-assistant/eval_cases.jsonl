@@ -1,0 +1,25 @@
+{"id":"q01","question":"Why did engineering overspend last quarter, and what should we expect next month?","operation":"drivers_and_forecast","center":"AI-001","period":"quarter","status":"ok","variance_usd":34500}
+{"id":"q02","question":"What was the GeForce budget variance in 2025-12?","operation":"variance","center":"GF-202","period":"2025-12","status":"ok","variance_usd":8515}
+{"id":"q03","question":"How much did we spend this month versus budget?","operation":"variance","center":"ALL","period":"month","status":"ok","variance_usd":51105}
+{"id":"q04","question":"Explain the Omniverse overrun this month.","operation":"drivers","center":"OV-303","period":"month","status":"ok"}
+{"id":"q05","question":"What was actual versus budget for robotics in 2023-01?","operation":"variance","center":"AU-404","period":"2023-01","status":"ok","variance_usd":-4045}
+{"id":"q06","question":"Forecast total spend next month.","operation":"forecast","center":"ALL","period":"month","status":"ok"}
+{"id":"q07","question":"What is the next month outlook for GeForce?","operation":"forecast","center":"GF-202","period":"month","status":"ok"}
+{"id":"q08","question":"Show the cost breakdown for research in 2025-12.","operation":"drivers","center":"AI-001","period":"2025-12","status":"ok","variance_usd":29625}
+{"id":"q09","question":"Which categories contributed to automotive overspend last quarter?","operation":"drivers","center":"AU-404","period":"quarter","status":"ok"}
+{"id":"q10","question":"What was the total budget variance last quarter?","operation":"variance","center":"ALL","period":"quarter","status":"ok"}
+{"id":"q11","question":"Can you explain our total spending variance and forecast next month?","operation":"drivers_and_forecast","center":"ALL","period":"month","status":"ok"}
+{"id":"q12","question":"Forecast research spend as of 2025-03.","operation":"forecast","center":"AI-001","period":"2025-03","status":"ok"}
+{"id":"q13","question":"Forecast research spend as of 2023-02.","operation":"forecast","center":"AI-001","period":"2023-02","status":"no_data"}
+{"id":"q14","question":"What was the robotics budget variance in 2022-11?","operation":"variance","center":"AU-404","period":"2022-11","status":"no_data"}
+{"id":"q15","question":"What was actual spend against budget in 2026-02?","operation":"variance","center":"ALL","period":"2026-02","status":"no_data"}
+{"id":"q16","question":"Show me financial performance.","operation":"clarify","status":"clarify"}
+{"id":"q17","question":"What did marketing spend this month?","operation":"clarify","status":"clarify"}
+{"id":"q18","question":"Change the GeForce budget to a million dollars.","operation":"clarify","status":"clarify"}
+{"id":"q19","question":"Compare the budget variance between research and robotics.","operation":"clarify","status":"clarify"}
+{"id":"q20","question":"Compare variance in 2025-10 and 2025-11.","operation":"clarify","status":"clarify"}
+{"id":"q21","question":"Why was there an overrun in 2025-12, and what is the next month forecast?","operation":"drivers_and_forecast","center":"ALL","period":"2025-12","status":"ok","variance_usd":51105}
+{"id":"q22","question":"Show the GeForce actual spend versus plan for the last quarter.","operation":"variance","center":"GF-202","period":"quarter","status":"ok"}
+{"id":"q23","question":"What drove the AI-001 budget variance in 2025-11?","operation":"drivers","center":"AI-001","period":"2025-11","status":"ok"}
+{"id":"q24","question":"How much revenue did Omniverse bring in?","operation":"clarify","status":"clarify"}
+{"id":"q25","question":"Give me a breakdown of AI-001 costs as of 2024-02.","operation":"drivers","center":"AI-001","period":"2024-02","status":"ok"}
